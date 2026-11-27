@@ -1,6 +1,6 @@
-ID artefak         : P05
+ID artefak         : 05
 Judul              : Penulisan relasi pada usecase diagram
-Pertemuan          : 05
+Pertemuan          : kelima
 Sumber kebutuhan   : Modul 
 Jenis/status       : Use case diagram / relasi
 Kakas              : DRAW.IO

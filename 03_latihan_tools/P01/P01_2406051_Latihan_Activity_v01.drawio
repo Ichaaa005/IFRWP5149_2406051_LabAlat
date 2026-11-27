@@ -1,0 +1,31 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="2ounBSxkU_-mvbnUPQFD">
+    <mxGraphModel dx="817" dy="504" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Go3Q3YOaSOjsmPbp9gSm-6" edge="1" parent="1" source="Go3Q3YOaSOjsmPbp9gSm-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="Go3Q3YOaSOjsmPbp9gSm-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Go3Q3YOaSOjsmPbp9gSm-1" parent="1" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="340" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Go3Q3YOaSOjsmPbp9gSm-2" parent="1" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="340" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Go3Q3YOaSOjsmPbp9gSm-7" edge="1" parent="1" source="Go3Q3YOaSOjsmPbp9gSm-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="Go3Q3YOaSOjsmPbp9gSm-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Go3Q3YOaSOjsmPbp9gSm-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Buka Daftar&amp;nbsp; Pendaftaran" vertex="1">
+          <mxGeometry height="60" width="120" x="295" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Go3Q3YOaSOjsmPbp9gSm-8" edge="1" parent="1" source="Go3Q3YOaSOjsmPbp9gSm-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="Go3Q3YOaSOjsmPbp9gSm-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Go3Q3YOaSOjsmPbp9gSm-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Lihat Informasi Ketersediaan" vertex="1">
+          <mxGeometry height="60" width="120" x="295" y="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
