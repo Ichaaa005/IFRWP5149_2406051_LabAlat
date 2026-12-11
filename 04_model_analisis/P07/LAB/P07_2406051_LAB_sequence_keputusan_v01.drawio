@@ -103,7 +103,7 @@
         <mxCell id="6XG6CIJV9NbqRCicEhIo-78" parent="1" style="text;html=1;fontSize=11;align=left;" value="menampilkan pesan peralatan&lt;br&gt;tidak tersedia;&lt;br&gt;pengajuan tidak dilanjutkan" vertex="1">
           <mxGeometry height="45" width="190" x="155" y="437" as="geometry" />
         </mxCell>
-        <mxCell id="6XG6CIJV9NbqRCicEhIo-79" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;" value="">
+        <mxCell id="6XG6CIJV9NbqRCicEhIo-79" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;dashed=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="364" y="487" as="sourcePoint" />
             <mxPoint x="140" y="487" as="targetPoint" />
@@ -152,7 +152,7 @@
         <mxCell id="6XG6CIJV9NbqRCicEhIo-89" parent="1" style="text;html=1;fontSize=11;align=left;" value="5. menampilkan ringkasan&lt;br&gt;pengajuan" vertex="1">
           <mxGeometry height="32" width="190" x="155" y="717" as="geometry" />
         </mxCell>
-        <mxCell id="6XG6CIJV9NbqRCicEhIo-90" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;" value="">
+        <mxCell id="6XG6CIJV9NbqRCicEhIo-90" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;dashed=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="364" y="750" as="sourcePoint" />
             <mxPoint x="140" y="750" as="targetPoint" />
@@ -161,7 +161,7 @@
         <mxCell id="6XG6CIJV9NbqRCicEhIo-91" parent="1" style="text;html=1;fontSize=11;align=left;" value="menampilkan pesan isian belum&lt;br&gt;lengkap;&lt;br&gt;peminjam diminta melengkapi isian" vertex="1">
           <mxGeometry height="45" width="200" x="155" y="793" as="geometry" />
         </mxCell>
-        <mxCell id="6XG6CIJV9NbqRCicEhIo-92" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;" value="">
+        <mxCell id="6XG6CIJV9NbqRCicEhIo-92" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;dashed=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="364" y="843" as="sourcePoint" />
             <mxPoint x="140" y="843" as="targetPoint" />
@@ -191,7 +191,7 @@
             <mxPoint x="376" y="983" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="6XG6CIJV9NbqRCicEhIo-98" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;" value="8. menampilkan nomor pengajuan">
+        <mxCell id="6XG6CIJV9NbqRCicEhIo-98" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;dashed=1;" value="8. menampilkan nomor pengajuan">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="364" y="1010" as="sourcePoint" />
             <mxPoint x="140" y="1010" as="targetPoint" />
@@ -221,7 +221,7 @@
         <mxCell id="6XG6CIJV9NbqRCicEhIo-105" parent="1" style="text;html=1;fontSize=11;align=left;" value="10. menampilkan bukti pengajuan&lt;br&gt;dengan nomor pengajuan" vertex="1">
           <mxGeometry height="32" width="200" x="155" y="1140" as="geometry" />
         </mxCell>
-        <mxCell id="6XG6CIJV9NbqRCicEhIo-106" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;" value="">
+        <mxCell id="6XG6CIJV9NbqRCicEhIo-106" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;rounded=0;fontSize=11;dashed=1;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="364" y="1173" as="sourcePoint" />
             <mxPoint x="140" y="1173" as="targetPoint" />

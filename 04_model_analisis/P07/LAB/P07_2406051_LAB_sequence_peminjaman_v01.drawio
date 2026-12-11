@@ -4,9 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="C22dU0TEtN9jgAj4bbrl-31" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=50;" value="Ref" vertex="1">
-          <mxGeometry height="75" width="598" x="307" y="262" as="geometry" />
-        </mxCell>
         <mxCell id="C22dU0TEtN9jgAj4bbrl-1" parent="1" style="text;html=1;fontSize=16;align=left;" value="&lt;b&gt;P07 LAB Sequence Ajukan Peminjaman Tahap 1: Lifeline dan Pesan Alur Normal&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="850" x="55" y="80" as="geometry" />
         </mxCell>
